@@ -175,3 +175,7 @@ function playVoice1(index) {
   speechSynthesis.speak(say);
 }
 
+//this eventlistner is used to cancel the speech synthesis when we reload the page.
+window.addEventListener("beforeunload", (e) => {
+  stop();
+});
