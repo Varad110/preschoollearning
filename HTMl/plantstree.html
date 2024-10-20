@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shapes</title>
+    <link rel="shortcut icon" href="/assets/sitelogo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="/CSS/index.css">
+</head>
+<body class="alphabet">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary bar">
+        <div class="container-fluid">
+            <div class="logo">
+                <a href="/index.html" onclick="stop()">
+                    <img src="/assets/sitelogo.png" alt="">
+                </a>
+            </div>
+            <div class="nav-Item justify-content-end">
+                <ul class="nav-link">
+                    <li>
+                        <a class="link" href="/index.html" onclick="stop()">Home</a>
+                    </li>
+                    <li>
+                      <a class="link" href="/HTMl/menu.html" onclick="stop()">Menu</a>
+                  </li>
+                    <li>
+                        <a class="link" href="/HTMl/about.html" onclick="stop()">About</a>
+                    </li>
+                </ul>
+            </div>
+            
+
+        </div>
+
+    </nav>
+    <div class="backbtn">
+        <a href="javascript:window.history.back()">
+          <img src="/assets1/backarrow.png" alt="Back">
+        </a>
+      </div>
+    <div class="playbtn d-flex justify-content-center">
+       
+    <button class="btn1" id="playbtn" onclick="show()">play!</button>
+</div>
+    
+    <div class="sliderContainer justify-content-center d-flex">
+        <div class="slideItem" id="slideItem">
+          <img id="imgSlide"   src="" onclick="playVoice1(counter)"/>
+        </div>
+      </div>
+       
+      </div>
+      <a class="prev-btn" id="prev-btn" onclick="prevImg()"> Prev</a>
+      <a class="next-btn" id="next-btn" onclick="nextImg()" >Next</a>
+
+
+      <footer>2024 @All Rights Reserved</footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="/JS/fruits.js"></script>
+</body>
+</html>
