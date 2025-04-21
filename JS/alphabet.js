@@ -129,7 +129,10 @@ function displayImage(index) {
   document.getElementById("slides").src = preloadedImages[index].src;
 }
 //this voices variable is used to get the list of voices from the API/speechSynthesis.//
-let voices = window.speechSynthesis.getVoices();
+let voices = [];
+window.speechSynthesis.onvoiceschanged = () => {
+  voices = window.speechSynthesis.getVoices();
+};
 let synth = window.speechSynthesis;
 
 // this event listner is used to show the slide related to the alphabet which is clicked on the keyboard//

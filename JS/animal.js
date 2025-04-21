@@ -206,7 +206,10 @@ function stop() {
       }};
     });
 
-  let voices = window.speechSynthesis.getVoices();
+  let voices = [];
+window.speechSynthesis.onvoiceschanged = () => {
+  voices = window.speechSynthesis.getVoices();
+};
 let synth = window.speechSynthesis;
 
 

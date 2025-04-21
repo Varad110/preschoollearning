@@ -60,7 +60,10 @@ function animate(){
 }
 
 //this voices variable is used to get the list of voices from the API/speechSynthesis.//
-let voices = window.speechSynthesis.getVoices();
+let voices = [];
+window.speechSynthesis.onvoiceschanged = () => {
+  voices = window.speechSynthesis.getVoices();
+};
 let synth = window.speechSynthesis;
 
 // let slides = document.getElementsByClassName("slideItem");//
