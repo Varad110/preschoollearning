@@ -1,7 +1,6 @@
 :root {
-  --footerBgColor: #464343;
-  --footerTextColor: #ffffffba;
-  
+  --footerBgColor: #ffffff;
+  --footerTextColor: #464343;
 }
 
 @media only screen and (min-width:1024px) and (max-width:1100px) {
