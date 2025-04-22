@@ -294,7 +294,8 @@ body::-webkit-scrollbar{
 }
 /* menu page css starts from here */
 .container {
- margin-top:20px ;
+  margin-top:20px ;
+  margin-bottom: 30px;
  display: grid;
   width:auto;
 }
